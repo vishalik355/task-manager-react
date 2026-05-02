@@ -1,4 +1,4 @@
-# Task Manager App
+# Task Manager Dashboard
 
 A modern task management application built using React.js.
 
